@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner-direct-single.svg)](https://stand-with-ukraine.pp.ua)
+
 # Moment of Honor CMS
 
 [![CI](https://github.com/ChernegaSergiy/moment-of-honor-cms/actions/workflows/ci.yml/badge.svg)](https://github.com/ChernegaSergiy/moment-of-honor-cms/actions/workflows/ci.yml)
