@@ -105,7 +105,7 @@ media.delete('/', async (c) => {
   const author = c.get('author');
   const token = c.get('installationToken');
   
-  const body = await c.req.json().catch(() => null);
+  const body = await c.req.json<{ path?: unknown }>().catch(() => null);
   if (!body || typeof body.path !== 'string') {
     return c.json({ error: 'Missing or invalid "path"' }, 400);
   }
