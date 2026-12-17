@@ -50,7 +50,7 @@ DELETE /api/media
 ## Cross-origin clients (CORS)
 
 The API is meant to be called from a separately hosted client — for example
-[`moment-of-honor-dashboard`](https://github.com/ChernegaSergiy/moment-of-honor-dashboard),
+[`moment-of-honor-dashboard`](https://github.com/khvylyna/moment-of-honor-dashboard),
 a static site with its own origin. Two things make that work:
 
 - **`ALLOWED_ORIGINS`** (a comma-separated list, set in [`wrangler.toml`](wrangler.toml))
