@@ -20,7 +20,7 @@ id = "607452151cb0495c97eaf9ef7402b33f"
 #   SESSION_SECRET             - Secret used to sign author session cookies
 
 [vars]
-CONTENT_REPO_OWNER = "ChernegaSergiy"
+CONTENT_REPO_OWNER = "khvylyna"
 CONTENT_REPO_NAME = "moment-of-honor-content"
 CONTENT_REPO_BRANCH = "main"
 # Comma-separated list of origins allowed to make credentialed cross-origin
